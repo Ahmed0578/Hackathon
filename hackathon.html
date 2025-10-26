@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hackathon</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+</head>
+<style>
+    /* BASE  */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background-color: #e7ffe5;
+        font-family: 'Poppins' sans-serif;
+    }
+
+    header {
+        background-color: #ebe212;
+        width: 100%;
+        max-width: 900px;
+        align-items: center;
+        place-items: center;
+        display: flex;
+        height: 9vh;
+        border: 1px none black;
+        border-radius: 10px;
+        margin: 20px 300px;
+        position: fixed;
+        top: 0;
+        justify-content: space-around;
+
+    }
+
+    .logo {
+        background-color: #2b300e;
+        color: #ebe212;
+        width: 160px;
+        border-radius: 10px;
+        height: 6vh;
+        display: flex;
+
+    }
+
+    .logo p {
+        font-size: 20px;
+        font-weight: bold;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        letter-spacing: 1px;
+        margin: 8px;
+    }
+
+    nav {
+        justify-content: space-evenly;
+        display: flex;
+    }
+
+    nav ul {
+        list-style: none;
+        color: black;
+        justify-content: space-between;
+        display: flex;
+        gap: 20px;
+        font-weight: 500;
+        margin: 60px 80px;
+
+    }
+
+    nav ul li {
+        font-size: 17px;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+    }
+
+    .button {
+        background-color: #2b300e;
+        color: #ebe212;
+        width: 160px;
+        border-radius: 10px;
+        height: 6vh;
+        display: flex;
+        margin: 50px 0;
+
+    }
+
+    .button p {
+        font-size: 20.5px;
+        margin: 10px 23px;
+        font-weight: bold;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+
+    /* FIRST */
+
+    main {
+        display: grid;
+        grid-template-columns: 1fr;
+        color: #2b300e;
+        place-items: center;
+        margin-top: 130px;
+    }
+
+    main h1,
+    h2 {
+        font-size: 4.5rem;
+        line-height: 1;
+        font-weight: 900;
+        font-family: 'Roboto', sans-serif;
+    }
+
+    main p {
+        line-height: 1;
+        font-size: 18px;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        color: #2b300e;
+        font-weight: lighter;
+        margin-top: 20px;
+    }
+
+    main button {
+        width: 100%;
+        max-width: 500px;
+        background-color: #2b300e;
+        color: white;
+        height: 7vh;
+        margin-top: 20px;
+        border-radius: 10px;
+    }
+
+    /* ANIMATION */
+
+  /* Container for the scrolling text */
+  .ticker-container {
+    /* position: relative; */
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    margin: 150px 0;
+    padding: 100px 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+
+  /* The moving strip */
+  .ticker {
+    /* display: inline-block; */
+    white-space: nowrap;
+    animation: scroll 20s linear infinite;
+    /* margin-top: 200px; */
+    transition: all ease;
+
+  }
+
+  .ticker span:hover {
+    animation-play-state: running;
+
+  }
+
+  /* Each text block */
+  .ticker span {
+    background: #2b300e;
+    color: #ffee00;
+    font-size: 60px;
+    font-weight: 900;
+    text-transform: uppercase;
+    padding: 20px 30px;
+    margin-right: 10px;
+    line-height: 1.5;
+  }
+
+  
+  /* Animation keyframes */
+  @keyframes scroll {
+    0% {
+      transform: translateX(0);
+    }
+
+    100% {
+      transform: translateX(-75%);
+    }
+  }
+
+  
+  /* The moving strip */
+  .two {
+    animation: two 5s ease-in infinite;
+    margin: 50px;
+  }
+
+  /* Each text block */
+  .two span {
+    background: #2b300e;
+    color: #ffee00;
+    font-size: 60px;
+    font-weight: 900;
+    text-transform: uppercase;
+    padding: 20px 30px;
+    margin-left: 50px 0;
+  }
+
+  /* Animation keyframes */
+  @keyframes two {
+    0% {
+      transform: translateX(-10%);
+    }
+
+    100% {
+      transform: translateX(30%);
+    }
+  }
+ .animation {
+    background-color: #1464d1;
+    width: 100%;
+    height: 70vh;
+    box-sizing: border-box;
+    margin: 100px 200px;
+    overflow: hidden;
+    max-width: 1100px;
+    border-radius: 20px;
+}
+
+  /* ======== ROCKET ======== */
+  .rocket {
+    position: relative;
+    bottom: 300px;
+    /* overflow: hidden; */
+    box-sizing: border-box;
+    left: -100px;
+    place-items: center;
+    width: 500px;
+    animation: flyRocket 8s ease-in-out infinite;
+
+  }
+
+  .rocket img {
+    width: 100%;
+    transform: rotate(10deg);
+    animation: flameShake 0.3s infinite alternate;
+  }
+
+  /* ======== ROCKET ANIMATIONS ======== */
+  @keyframes flyRocket {
+    0% {
+      transform: translate(0, 0) rotate(0deg);
+    }
+
+    25% {
+      transform: translate(500px, -100px) rotate(5deg);
+    }
+
+    50% {
+      transform: translate(900px, 0px) rotate(-3deg) ;
+    }
+
+    75% {
+      transform: translate(1300px, -120px) rotate(6deg);
+    }
+
+    100% {
+      transform: translate(1600px, 0px) rotate(0deg);
+    }
+  }
+
+  @keyframes flameShake {
+    from {
+      transform: rotate(10deg) scale(1);
+    }
+
+    to {
+      transform: rotate(11deg) scale(1.02);
+    }
+  }
+
+/* GRID */
+
+
+
+  .grid h1 {
+
+    text-align: center;
+    color: #2b300e;
+
+    letter-spacing: -1.12px;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-family: Roobert, sans-serif;
+    font-size: 3.5rem;
+    font-weight: 900;
+    line-height: 1;
+  }
+
+
+  .grid p {
+    font-size: 1rem;
+    max-width: 600px;
+    font-size: 29px;
+    font-weight: 500;
+    margin-bottom: 50px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    color: #2b300e;
+  }
+
+  /* ===== GRID SECTION ===== */
+  .grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    /* gap between rows only */
+    width: 100%;
+    place-items: center;
+    margin: auto;
+    max-width: 1100px;
+  }
+
+  /* Each row (lines1, lines2) */
+  .lines1,
+  .lines2 {
+    display: flex;
+    justify-content: center;
+
+    /* align-items: stretch;
+    flex-wrap: wrap; */
+  }
+
+  /* ✅ Fix: Added only this small margin for top row boxes */
+  .lines1 .card:first-child {
+    margin-right: 30px;
+    /* creates space only between green and yellow in top row */
+  }
+
+  .lines2 .card:first-child {
+    margin-right: 30px;
+    /* creates space only between green and yellow in top row */
+  }
+
+  .card {
+    border-radius: 25px;
+    padding: 30px;
+    color: #111;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease;
+    overflow: hidden;
+
+  }
+
+
+
+  .card.green {
+    background-color: #4eb684;
+    border-radius: 40px;
+    /* width: 100%; */
+    width: 1100px;
+    min-height: 70px;
+
+  }
+
+  .card.green {
+    justify-content: flex-start;
+    align-items: flex-start;
+
+  }
+
+
+  .card.yellow {
+    background-color: #ebe212;
+    border-radius: 40px;
+    max-width: 1000px;
+    min-height: 70px;
+  }
+
+  .card.yellow h2 {
+    text-align: center;
+  }
+
+
+  .card img {
+    width: 100%;
+    height: auto;
+    max-height: 250px;
+    object-fit: contain;
+    margin-bottom: 20px;
+  }
+
+  .card h2 {
+    font-size: 2.8rem;
+    font-weight: 900;
+    margin-bottom: 10px;
+    color: #2b300e;
+  }
+
+  .card p {
+    font-size: 1.5rem;
+    color: #2b300e;
+    font-weight: 600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+
+  @media (max-width: 900px) {
+    .lines1 .card:first-child {
+      margin-right: 0;
+      /* remove margin on mobile */
+    }
+
+    .lines1,
+    .lines2 {
+      flex-direction: column;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .card {
+      max-width: 90%;
+    }
+  }
+
+
+
+
+
+
+
+  /* INFO-GRID-2 */
+  .line-2 {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .line-2 h2 {
+    letter-spacing: -.8px;
+    font-weight: 900;
+    font-size: 2.5rem;
+    line-height: 1;
+    text-align: center;
+    font-family: 'Roboto' sans-serif;
+    margin: 100px 0 0 0;
+    color: #2b300e;
+  }
+
+  .boxes {
+    background-color: #caffc6;
+    display: flex;
+    gap: 50px;
+    width: 100%;
+    max-width: 1350px;
+    margin: 50px 70px;
+    padding: 50px;
+
+  }
+
+  .boxes h2 {
+    font-family: 'Roboto' sans-serif;
+
+  }
+
+  .boxes p {
+    margin: 50px 0;
+    font-weight: 500;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+
+  .black img {
+    background-color: yellow;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 50px;
+  }
+
+  .white img {
+    background-color: white;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 50px;
+  }
+
+  .blue img {
+    background-color: yellow;
+    width: 100%;
+    max-width: 1000%;
+    height: auto;
+    border-radius: 50px;
+  }
+
+  /*  LINE-3 */
+  /* ===== GRID SECTION ===== */
+  .line-4 {
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    gap: 50px;
+    /* gap between rows only */
+    width: 100%;
+    /* place-items: center; */
+    /* margin: auto; */
+    max-width: 1100px;
+  }
+
+  .line-3 h1 {
+    font-size: 65px;
+    font-weight: 900;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    margin: 50px 0 1px 0;
+    color: #2b300e;
+  }
+
+  .line-3 p {
+    text-align: center;
+    font-size: 24px;
+    line-height: 1;
+    font-weight: 450;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #2b300e;
+  }
+
+  .line-3 button {
+    width: 100%;
+    max-width: 900px;
+    margin: 30px 350px;
+    justify-content: center;
+    place-items: center;
+    background-color: #2b300e;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+
+  }
+
+
+  .process-card {
+    background-color: #ebe212;
+    /* Bright Yellow for all cards */
+    border-radius: 10px;
+    width: 100%;
+    max-width: 1400px;
+    /* Wide layout */
+    min-height: 500px;
+    /* Base height for each card */
+    padding: 40px 70px;
+    display: flex;
+    flex-wrap: wrap;
+    /* Allows nav-in-card to wrap below columns */
+    position: static;
+    place-items: center;
+    overflow: hidden;
+    margin: 20px 50px ;
+  }
+
+  .process-card.green-bg {
+    background-color: #caffc6;
+    /* Green for the last card */
+    color: #2b300e;
+    /* White text on green */
+  }
+ 
+
+  /* REFACTORED: Step number is now a flow element, not absolute */
+  .step-number {
+    position: static;
+    /* Removed absolute positioning */
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #4eb684;
+    /* Visible color for flow element */
+    margin-bottom: 5px;
+    opacity: 1;
+    display: block;
+    top: auto;
+    /* Reset */
+    left: auto;
+    /* Reset */
+    z-index: 1;
+    /* Reset */
+    background-color: #ebe212;
+    color: black;
+    width: 70px;
+    height: 7vh;
+    place-items: center;
+    text-align: center;
+    align-content: center;
+    border-radius: 10px;
+    margin-bottom: 300px;
+  }
+
+  .process-card.green-bg .step-number {
+    color: #ffeb3b;
+    /* Yellow on green */
+  }
+
+
+  .text-content {
+    flex: 1;
+    /* Takes up available space */
+    max-width: 80%;
+    /* Text occupies left half */
+    padding-right: 40px;
+    z-index: 2;
+    position: static;
+    /* Keep relative to contain any relative children, but not strictly needed */
+  }
+
+  .text-content h2 {
+    font-size: 3rem;
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 15px;
+  }
+
+  .text-content p {
+    font-size: 1.50rem;
+    text-align: left;
+    max-width: none;
+    margin-bottom: 0;
+    color: inherit;
+  }
+
+  /* --- Specific Illustration Adjustments (RESET ALL ABSOLUTE OFFSETS) --- */
+
+  /* First Card Illustration Reset */
+  .process-card:nth-child(1) .illustration img {
+    position: static;
+    max-width: 100%;
+    max-height: 100%;
+  }
+
+  /* Second Card Illustration Reset */
+  .process-card:nth-child(2) .illustration img {
+    position: static;
+    max-width: 100%;
+    max-height: 100%;
+  }
+
+  /* Third Card (Green) Specific Illustrations (RESET TO FLOW) */
+  .process-card:nth-child(3) .illustration {
+    display: flex;
+    /* Use flex to align the multiple images */
+    flex-direction: column;
+    /* Stack the elements vertically */
+    gap: 10px;
+    /* Space between the images */
+    justify-content: center;
+    align-items: center;
+  }
+
+  .process-card:nth-child(3) .illustration .main-wallet-img,
+  .process-card:nth-child(3) .illustration .cash-img,
+  .process-card:nth-child(3) .illustration .cards-img,
+  .process-card:nth-child(3) .illustration .person-img {
+    position: static;
+    /* Crucial: Reset all absolute positioning for flow */
+    max-width: 150px;
+    height: auto;
+    margin: 0;
+    z-index: auto;
+    /* Reset */
+    right: auto;
+    /* Reset */
+    bottom: auto;
+    /* Reset */
+  }
+
+
+
+
+  /* --- MOBILE RESPONSIVENESS --- */
+  @media (max-width: 900px) {
+
+    /* Most mobile styling already uses flow and is kept */
+    .process-card {
+      flex-direction: column;
+      padding: 30px;
+      min-height: auto;
+    }
+
+    /* Since .step-number is already flow, these are now redundant but kept as safety */
+    .step-number {
+      top: 20px;
+      left: 20px;
+      font-size: 1.25rem;
+      /* Maintain flow size */
+    }
+
+    .text-content {
+      max-width: 100%;
+      padding-right: 0;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .text-content p {
+      text-align: center;
+    }
+
+    .illustration {
+      position: static;
+      width: 100%;
+      height: auto;
+      max-height: 250px;
+      top: auto;
+      right: auto;
+    }
+
+    .illustration img {
+      position: static;
+      max-width: 80%;
+      max-height: 80%;
+      top: auto;
+      right: auto;
+      bottom: auto;
+    }
+
+    /* Green card mobile reset */
+    .process-card:nth-child(3) .illustration {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: row;
+      /* Display images in a row on mobile */
+      flex-wrap: wrap;
+    }
+
+    .process-card:nth-child(3) .illustration .main-wallet-img,
+    .process-card:nth-child(3) .illustration .cash-img,
+    .process-card:nth-child(3) .illustration .cards-img,
+    .process-card:nth-child(3) .illustration .person-img {
+      position: relative;
+      max-width: 100px;
+      /* Further shrink images on mobile for a row display */
+      max-height: 100px;
+      margin: 5px;
+    }
+
+  }
+
+
+
+
+
+
+
+
+
+  
+.first-section {
+    width: 100%;
+       margin: 50px 300px;
+    max-width: 1000px;
+    padding-bottom: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.first-section h1 {
+    font-size: 4rem;
+    font-weight: 900;
+    line-height: 1.1;
+    text-align: left;
+    max-width: 600px;
+    margin: 0 200px;text-align: center;
+color: #2b300e;
+}
+
+.grid-container {
+    width: 100%;
+    max-width: 1000px;
+    display: grid;
+    margin: 0 300px;
+    /* Two columns for desktop, with a tight gap */
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.testimonial-card {
+    padding: 30px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* --- Specific Card Colors --- */
+.bg-yellow { background-color: #ffeb3b; }
+.bg-pink { background-color: #ffc0cb; }
+.bg-green { background-color: #4eb684; }
+.text-white { color: white; }
+
+/* --- Content Styling --- */
+.quote {
+    font-size: 1.3rem;
+    font-weight: 600;
+    line-height: 1.4;
+    margin-bottom: 25px;
+}
+
+.author-info {
+    margin-top: auto; /* Pushes the author block to the bottom */
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.author-name {
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+.author-title {
+    font-size: 0.9rem;
+    font-weight: 400;
+    opacity: 0.8;
+}
+
+.profile-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #1a1a1a;
+    flex-shrink: 0;
+}
+/* White border for cards with white text */
+.text-white .profile-img {
+    border: 3px solid white;
+}
+
+
+
+
+/* --- MOBILE RESPONSIVENESS --- */
+@media (max-width: 768px) {
+    .header-section h1 {
+        font-size: 2.5rem;
+        text-align: center;
+        max-width: 100%;
+    }
+    
+    .grid-container {
+        /* Single column on mobile */
+        grid-template-columns: 1fr;
+    }
+
+    .testimonial-card {
+        min-height: 200px; /* Ensure cards are readable height on mobile */
+    }
+
+}
+
+</style>
+
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <p>🌴 HARBOUR</p>
+        </div>
+        <nav>
+            <ul>
+                <li>mission</li>
+                <li>benefits</li>
+                <li>process</li>
+                <li>testimonials</li>
+            </ul>
+
+            <button class="button">
+                <p>Apply Today</p>
+            </button>
+        </nav>
+    </header>
+    <!-- MAIN -->
+    <main>
+        <h1>Setup your base <br>in the UAE in a</h1>
+        <h2>few clicks.</h2>
+        <p>We help you setup entities at cost with vetted <br> freezones. No margins. No BS. No random costs.  </p>
+        <button>Apply Today</button>
+    </main>
+<!-- ANIMATION -->
+<div class="animation">
+    <div class="ticker-container">
+<div class="ticker">
+        <div class="ticker">
+            <span>COME TO UAE</span>
+            <span>COME TO UAE</span>
+            <span>COME TO UAE</span>
+            <span>COME TO UAE</span>
+            <span>COME TO UAE</span>
+        </div>
+        <div class="two">
+            <span>COME TO UAE</span>
+            <span>COME TO UAE</span>
+            <span>COME TO UAE</span>
+            <span>COME TO UAE</span>
+            <span>COME TO UAE</span>
+        </div>
+        <div class="ticker">
+            <span>COME TO UAE</span>
+            <span>COME TO UAE</span>
+            <span>COME TO UAE</span>
+            <span>COME TO UAE</span>
+            <span>COME TO UAE</span>
+        </div>
+        </div>
+     
+    </div>
+       <div class="rocket">
+            <img src="./assists/rocket.png" alt="">
+        </div>
+</div>
+<!-- GRID    -->
+  <div class="grid">
+
+
+
+    <h1>We built harbour because <br> we’ve been in your shoes!</h1>
+    <p>The process to set things up can feel opaque and confusing. That’s why we cut out the middleman and went straight
+      to the source.</p>
+
+    <div class="lines1">
+      <div class="card green">
+        <img
+          src="https://cdn.prod.website-files.com/64d2ac3dbb359ecfd381fa95/64e15c6e44c35d763536ab6d_Group%2010-p-800.png"
+          alt="Checklist Illustration">
+        <div>
+          <h2>Fast setup, from <br>anywhere.</h2>
+          <p>Get your entity in 3 weeks. Kick up your heels and let us do the grunt work.</p>
+        </div>
+      </div>
+
+      <div class="card yellow">
+        <div>
+          <h2>Dedicated Support</h2>
+          <p>Since we work directly with freezones we can <br> accurately answer all of your questions!</p>
+        </div>
+
+
+        <img src="https://cdn.prod.website-files.com/64d2ac3dbb359ecfd381fa95/64e15c6e0a31654151cd7689_41-p-500.png  "
+          alt="Piggy Bank Illustration">
+      </div>
+    </div>
+
+    <div class="lines2">
+      <div class="card yellow">
+        <img src="https://cdn.prod.website-files.com/64d2ac3dbb359ecfd381fa95/64e15c6e6e4ab569247f5789_20-p-500.png"
+          alt="Support Illustration">
+        <div>
+          <h2>Get a bank account right after.</h2>
+          <p>Make transfers, deposits, and issue cards easily with trusted partners.</p>
+        </div>
+
+      </div>
+
+      <div class="card green">
+        <div>
+          <h2>Vetted vendors for the <br> other things you’ll need!</h2>
+          <p>From health insurance, to recommendations for <br> places, car rental or tax advice. We got you!</p>
+        </div>
+        <img
+          src="https://cdn.prod.website-files.com/64d2ac3dbb359ecfd381fa95/64e15c6f49e674bb2993405d_Group%2015-p-800.png"
+          alt="Vendor Illustration">
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="line-2">
+
+    <h2> Our goal is to help 5,000 talented <br> founders, builders, and operators to <br> setup their base in the UAE
+      by 2025. </h2>
+
+
+
+    <div class="boxes">
+      <div class="black">
+
+
+
+        <img src="./assists/line-2 1.png"
+          alt="Piggy Bank Illustration">
+        <div>
+          <h2>Dedicated Support</h2>
+          <p>Since we work directly with freezones we can accurately answer all of your questions!</p>
+        </div>
+      </div>
+      <div class="white">
+
+
+<img src="./assists/line-2 2.png" 
+          alt="Piggy Bank Illustration">
+        <div>
+          <h2>Dedicated Support</h2>
+          <p>Since we work directly with freezones we can accurately answer all of your questions!</p>
+        </div>
+      </div>
+      <div class="blue">
+
+
+<img src="./assists/line-2 3.png" 
+          alt="Piggy Bank Illustration">
+        <div>
+          <h2>Dedicated Support</h2>
+          <p>Since we work directly with freezones we can accurately answer all of your questions!</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="line-3">
+    <h1>How does this work?</h1>
+    <p>Thanks to our direct partnerships with leading freezones in the region, <br> we’ve made the process super simple!
+    </p>
+    <button>Apply Today</button>
+  </div>
+
+  <div class="process-card green-bg">
+    <!-- Step number moved to be a flow element -->
+    <div class="text-content">
+      <div class="step-number" style="color: black;">01</div>
+      <h2>Quick consultation call</h2>
+      <p>Schedule a 1:1 call with our team to talk through your ideal corporate and personal setup. You can skip this
+        step if you'd like to!</p>
+    </div>
+    <div class="illustration">
+        <img src="./assists/image-1.png" 
+        alt="Consultation Illustration">
+    </div>
+  </div>
+
+  <div class="process-card">
+    <!-- Step number moved to be a flow element -->
+    <div class="text-content">
+      <div class="step-number" style="background-color: black; color: #ebe212; ">02</div>
+      <h2>Submit 4 documents</h2>
+      <p>Once you've paid the registration fees, and submitted these documents we convert them to ideal format for the
+        freezone and petition for a license.</p>
+    </div>
+    <div class="illustration">
+        <img src="./assists/image-2.png" 
+        alt="Documents Illustration">
+    </div>
+  </div>
+
+  <div class="process-card green-bg">
+    <!-- Step number moved to be a flow element -->
+    <div class="text-content">
+      <div class="step-number" style="color: black;">03</div>
+      <h2>Get your business license!</h2>
+      <p>In 3 weeks after submitting your documents, we’ll email you your business license. You can now issue a visa for
+        yourself or setup a bank account.</p>
+    </div>
+      <div class="illustration">
+        <img src="./assists/image-3.png"
+        alt="Consultation Illustration">
+    </div>
+
+  </div>
+
+  
+<div class="first-section">
+    <h1>Loved by founders all over the world.</h1>
+</div>
+
+<div class="grid-container">
+
+    <!-- Card 1: Yellow (Short) -->
+    <div class="testimonial-card bg-yellow" style="grid-row: span 1;">
+        <p class="quote">“Harbour helped me set up my business with ease. The process was quick and the team was incredibly supportive throughout.”</p>
+        <div class="author-info">
+            <img class="profile-img" src="https://placehold.co/50x50/333/fff?text=AD" alt="Profile of Jane Smith">
+            <div>
+                <div class="author-name">Ahmed developer</div>
+                <div class="author-title">CEO, Innovatech</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 2: Pink (Tall) -->
+    <div class="testimonial-card bg-pink" style="grid-row: span 2;">
+        <p class="quote">“The best part of Harbour is the dedicated support. Whenever I had a question about licensing or banking, their experts responded quickly and solved my issue immediately. Highly recommend to any remote entrepreneur.”</p>
+        <div class="author-info">
+            <img class="profile-img" src="https://placehold.co/50x50/333/fff?text=AD" alt="Profile of Mike Brown">
+            <div>
+                <div class="author-name">Ahmed developer</div>
+                <div class="author-title">Founder, Global Reach</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 3: Green (Medium) -->
+    <div class="testimonial-card bg-green text-white" style="grid-row: span 1;">
+        <p class="quote">“From start to finish, the incorporation was seamless. Their fees were transparent, and there were no hidden costs.”</p>
+        <div class="author-info">
+            <img class="profile-img" src="https://placehold.co/50x50/eee/333?text=AD" alt="Profile of Lisa Adams">
+            <div>
+                <div class="author-name">Ahmed developer</div>
+                <div class="author-title">Director, Creative Labs</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 4: Yellow (Tall) -->
+    <div class="testimonial-card bg-yellow" style="grid-row: span 2;">
+        <p class="quote">“I appreciated the straightforward documentation process. They clearly outlined what was needed, minimizing the back-and-forth. The included bank account setup was a massive time-saver for my consulting business.”</p>
+        <div class="author-info">
+            <img class="profile-img" src="https://placehold.co/50x50/333/fff?text=AD" alt="Profile of Robert Davis">
+            <div>
+                <div class="author-name">Ahmed developer</div>
+                <div class="author-title">Consulting Partner</div>
+            </div>
+        </div>
+    </div>
+
+   
+
+    <!-- Card 5: Pink (Short) -->
+    <div class="testimonial-card bg-pink" style="grid-row: span 1;">
+        <p class="quote">“Fantastic experience! My license was issued much faster than I expected, allowing me to start operations almost immediately.”</p>
+        <div class="author-info">
+            <img class="profile-img" src="https://placehold.co/50x50/333/fff?text=AD" alt="Profile of Chris Fox">
+            <div>
+                <div class="author-name">Ahmed developer</div>
+                <div class="author-title">Tech Lead, Beta Solutions</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 6: Green (Short) -->
+    <div class="testimonial-card bg-green text-white" style="grid-row: span 1;">
+        <p class="quote">“Couldn't have done it without Harbour. The clarity and speed of their service are unmatched.”</p>
+        <div class="author-info">
+            <img class="profile-img" src="https://placehold.co/50x50/eee/333?text=AD" alt="Profile of Anna Wong">
+            <div>
+                <div class="author-name">Ahmed developer</div>
+                <div class="author-title">E-commerce Founder</div>
+            </div>
+        </div>
+    </div>
+ <!-- Card 7: Yellow (Tall) -->
+    <div class="testimonial-card bg-yellow" style="grid-row: span 2;">
+        <p class="quote">“I appreciated the straightforward documentation process. They clearly outlined what was needed, minimizing the back-and-forth. The included bank account setup was a massive time-saver for my consulting business.”</p>
+        <div class="author-info">
+            <img class="profile-img" src="https://placehold.co/50x50/333/fff?text=AD" alt="Profile of Robert Davis">
+            <div>
+                <div class="author-name">Ahmed developer</div>
+                <div class="author-title">Consulting Partner</div>
+            </div>
+        </div>
+    </div>
+ <!-- Card 8: Yellow (Tall) -->
+    <div class="testimonial-card bg-yellow" style="grid-row: span 1;">
+        <p class="quote">“I appreciated the straightforward documentation process. They clearly outlined what was needed, minimizing the back-and-forth. The included bank account setup was a massive time-saver for my consulting business.”</p>
+        <div class="author-info">
+            <img class="profile-img" src="https://placehold.co/50x50/333/fff?text=AD" alt="Profile of Robert Davis">
+            <div>
+                <div class="author-name">Ahmed developer</div>
+                <div class="author-title">Consulting Partner</div>
+            </div>
+        </div>
+    </div>
+ <!-- Card 9: Yellow (Tall) -->
+    <div class="testimonial-card bg-yellow" style="grid-row: span 1;">
+        <p class="quote">“I appreciated the straightforward documentation process. They clearly outlined what was needed, minimizing the back-and-forth. The included bank account setup was a massive time-saver for my consulting business.”</p>
+        <div class="author-info">
+            <img class="profile-img" src="https://placehold.co/50x50/333/fff?text=AD" alt="Profile of Robert Davis">
+            <div>
+                <div class="author-name">Ahmed developer</div>
+                <div class="author-title">Consulting Partner</div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+
+</html>
